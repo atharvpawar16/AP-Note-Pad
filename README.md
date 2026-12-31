@@ -94,5 +94,4 @@ stopped and its "Start with Windows" entry removed.
 Verified on the author's Windows 11 machine (author-reported): install, note
 visibility and Win+D recovery (v0.3.6); install over 0.3.6 and uninstall keeping
 notes (v0.3.7, 2026-11-24). The build and test harness otherwise runs on Linux.
-Behavior on the Windows lock screen and virtual desktops is not verified yet
-(issue #2).
+Behavior on the Windows lock screen and virtual desktops is not verified.
