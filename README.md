@@ -50,6 +50,20 @@ The installer sets up the app per-user under
 `%LOCALAPPDATA%\Programs\AP Note Pad`; no administrator rights needed. The build is
 unsigned, so Windows SmartScreen may show its standard warning for unrecognized apps.
 
+### Check your download
+
+Because the build is unsigned there is no certificate to vouch for it, so each
+release publishes the SHA-256 of its files. Compare before you run anything:
+
+```
+9dc6a3941532457494ca99e552a200674ac0d0455435528812837ac56e258f1e  AP-Note-Pad-Setup-0.3.7.exe
+6eb50488d4e3defd1983de94dca9e74f605ed71765445005d4de0a827d123222  AP-Note-Pad-Portable-0.3.7.zip
+```
+
+On Windows: `certutil -hashfile AP-Note-Pad-Setup-0.3.7.exe SHA256`. On Linux or
+macOS: `sha256sum` or `shasum -a 256`. A different hash means the file did not
+download intact, or did not come from this repository's release page.
+
 ## Build from source
 
 Requires Node.js LTS.
